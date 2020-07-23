@@ -3,6 +3,7 @@ Welcome to the leadiro-exam wiki!
 # On this project we have 5 end points:
 
  **1. /validate/email** - This end point will let you validate email address. If valid will return true and false if not.
+### 
  Request Parameter: email
  **2. /validate/postcode** - This end point will let you validate if the post code is existing and if valid the return will be it's region.
  Request Parameter: postcode
